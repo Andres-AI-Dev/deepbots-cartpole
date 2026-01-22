@@ -181,7 +181,6 @@ DEF ROBOT Robot {
         children [
           DEF POLE_ENDPOINT Solid {
             translation 0.5000000000000002 0 0
-            scale 0.1 0.1 0.1
             children [
               DEF BALL Shape {
                 appearance PBRAppearance {
@@ -189,7 +188,7 @@ DEF ROBOT Robot {
                   metalness 0
                 }
                 geometry Sphere {
-                  radius 0.1
+                  radius 0.01
                 }
               }
             ]
